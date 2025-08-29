@@ -1,0 +1,110 @@
+*{
+    color: rgb(0, 0, 0);
+    margin:0%;
+    box-sizing: border-box;
+    padding:0%
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+}
+
+h2 {
+    color: rgb(255, 255, 255);
+}
+
+body > header{
+    background-color: rgb(209, 43, 255);
+    padding: 64px 8;
+    color: #fff;
+}
+
+header li{
+    display: inline;
+}
+
+header li a{
+    color: #fff;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.container{
+    width: 1264px;
+    margin: 0, auto, 0, auto;
+}
+
+.creation-date{
+    color: rgb(198, 0, 205);
+}
+
+.articles{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.articles article img{
+    height: 160px ;
+}
+
+.articles article {
+    width: 30%;
+}
+
+section{
+    padding: 16px 8;
+}
+
+section h2,
+.articles article{
+    margin-bottom: 16px;
+}
+
+.articles article h3{
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.articles article a{
+    background-color: rgb(71, 15, 151);
+    color:rgb(182, 100, 237);
+    padding: 8px;
+    display: inline-block;
+    text-decoration: none;
+}
+ 
+.articles article a:hover{
+    text-decoration: underline;
+    background-color: rgb(136, 0, 255);
+}
+ 
+#esporte{
+    background-color: rgb(133, 58, 207);
+}
+#esporte .articles article a{
+    background-color: rgba(92, 18, 152, 0.571);
+}
+#economia{
+    background-color: rgb(133, 15, 117);
+    #economia .articles .article a{
+        background-color: black;
+    }
+}
+#culinaria{
+    background-color: rgb(171, 0, 134);
+}
+#culinaria .articles article a{
+    background-color: rgb(115, 0, 81);
+}
+#entretenimento{
+    background-color: rgb(79, 9, 58);
+}
+#entretenimento .articles article a{
+    background-color: rgb(76, 0, 128);
+}
